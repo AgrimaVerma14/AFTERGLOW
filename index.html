@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09080f">
+  <meta name="description" content="AFTERGLOW — A Museum of Things That Never Existed. An experimental digital art experience.">
+  <title>AFTERGLOW — Museum of the Impossible</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="intro" id="intro">
+    <div class="intro-mark">A<span>✳</span></div>
+    <p>THE IMPOSSIBLE IS WAITING</p>
+    <div class="intro-line"><i></i></div>
+  </div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#" aria-label="Afterglow home">AFTERGLOW<span>®</span></a>
+    <div class="top-meta"><span class="live-dot"></span> OPEN 24 HOURS / EVERYWHERE</div>
+    <button class="sound-toggle" id="themeToggle" aria-label="Change atmosphere">◐ <span>ATMOSPHERE</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span>001 — 999</span> / AN EXPERIMENT IN WONDER</p>
+        <h1>A museum of<br><em>things that</em><br>never existed<span class="period">.</span></h1>
+        <p class="hero-desc">A collection of impossible objects, borrowed memories<br class="desktop"> and places you almost remember.</p>
+        <button class="enter-button" id="enterButton"><span>ENTER THE MUSEUM</span><b>↗</b></button>
+      </div>
+      <div class="hero-art" aria-label="Abstract floating sculpture">
+        <div class="halo"></div>
+        <div class="sculpture">
+          <div class="sculpture-core"></div><div class="sculpture-ring ring-a"></div>
+          <div class="sculpture-ring ring-b"></div><div class="sculpture-ring ring-c"></div>
+          <div class="sculpture-orb"></div>
+        </div>
+        <span class="art-coordinate coord-a">FIG. 01 / THE SOFT UNKNOWN</span>
+        <span class="art-coordinate coord-b">34° 08' 11.2"</span>
+      </div>
+      <div class="hero-footer"><span>SCROLL TO WANDER</span><span class="scroll-line"></span><span>EST. OUTSIDE OF TIME</span></div>
+      <div class="vertical-note">A PLACE BETWEEN WHAT IS AND WHAT COULD BE</div>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="section-index">[ A NOTE FROM THE CURATORS ]</div>
+      <p class="manifesto-text">Somewhere between <em>memory</em> and imagination,<br>there is a place for everything that <span>never was.</span></p>
+      <div class="manifesto-bottom"><span>NO TICKETS. NO MAPS. NO WRONG TURNS.</span><span>JUST FOLLOW THE LIGHT.</span></div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE PERMANENT COLLECTION / 01—06</p><h2>Objects from<br><em>elsewhere.</em></h2></div>
+        <p class="heading-aside">Each artifact is a small<br>door to another possibility.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter artworks">
+        <button class="filter active" data-filter="all">ALL OBJECTS <sup>06</sup></button>
+        <button class="filter" data-filter="memory">MEMORY <sup>02</sup></button>
+        <button class="filter" data-filter="cosmos">COSMOS <sup>02</sup></button>
+        <button class="filter" data-filter="nature">NATURE <sup>02</sup></button>
+      </div>
+      <div class="art-grid" id="artGrid">
+        <article class="art-card tall" data-category="memory" data-art="0">
+          <div class="art-visual visual-memory"><div class="glass-frame"><div class="floating-photo"></div><div class="photo-shadow"></div></div><span class="visual-label">A MEMORY IN AMBER</span></div>
+          <div class="card-meta"><span>01 / MEMORY</span><span>OPEN ARTIFACT ↗</span></div><h3>The almost-summer</h3><p>A season you remember, but never lived.</p>
+        </article>
+        <article class="art-card" data-category="cosmos" data-art="1">
+          <div class="art-visual visual-cosmos"><div class="planet planet-one"></div><div class="planet-ring"></div><span class="visual-label">ORBITAL STUDY Nº 08</span></div>
+          <div class="card-meta"><span>02 / COSMOS</span><span>OPEN ARTIFACT ↗</span></div><h3>A planet for the lost</h3><p>It only appears when you stop looking.</p>
+        </article>
+        <article class="art-card" data-category="nature" data-art="2">
+          <div class="art-visual visual-nature"><div class="flower"><i></i><i></i><i></i><i></i><i></i><b></b></div><span class="visual-label">BOTANICAL ANOMALY</span></div>
+          <div class="card-meta"><span>03 / NATURE</span><span>OPEN ARTIFACT ↗</span></div><h3>The flower that listens</h3><p>It blooms in the presence of a secret.</p>
+        </article>
+        <article class="art-card" data-category="cosmos" data-art="3">
+          <div class="art-visual visual-moon"><div class="moon"></div><div class="moon-shadow"></div><span class="visual-label">LUNAR FRAGMENT / 03</span></div>
+          <div class="card-meta"><span>04 / COSMOS</span><span>OPEN ARTIFACT ↗</span></div><h3>Moon, in lowercase</h3><p>A quieter version of the night sky.</p>
+        </article>
+        <article class="art-card" data-category="nature" data-art="4">
+          <div class="art-visual visual-water"><div class="water-drop"></div><div class="water-ripple"></div><span class="visual-label">SPECIMEN 004 / STILLNESS</span></div>
+          <div class="card-meta"><span>05 / NATURE</span><span>OPEN ARTIFACT ↗</span></div><h3>An ocean in a teacup</h3><p>Somewhere, a tide is waiting for you.</p>
+        </article>
+        <article class="art-card tall" data-category="memory" data-art="5">
+          <div class="art-visual visual-door"><div class="door-frame"><div class="door-light"></div></div><span class="visual-label">THRESHOLD / DO NOT KNOCK</span></div>
+          <div class="card-meta"><span>06 / MEMORY</span><span>OPEN ARTIFACT ↗</span></div><h3>The door at 3:17</h3><p>It opens onto the place you left behind.</p>
+        </article>
+      </div>
+      <div class="collection-end"><span>YOU HAVE SEEN 06 OF 06</span><span>THE COLLECTION IS NEVER COMPLETE</span></div>
+    </section>
+
+    <section class="interlude">
+      <div class="interlude-star">✳</div>
+      <p class="eyebrow">A SMALL INTERRUPTION</p>
+      <h2>Take a moment.<br><em>Become a moment.</em></h2>
+      <p class="interlude-copy">Move your cursor. Stay a little. The museum notices.</p>
+      <button class="whisper-button" id="whisperButton">REVEAL A WHISPER <span>↗</span></button>
+      <p class="whisper" id="whisper" aria-live="polite"></p>
+    </section>
+
+    <section class="leave-trace" id="trace">
+      <div class="trace-art"><div class="trace-sun"></div><div class="trace-land"></div><span>AN OPEN EDITION / YOURS TO LEAVE</span></div>
+      <div class="trace-content">
+        <p class="eyebrow">THE VISITOR'S ROOM / 07</p>
+        <h2>Leave something<br><em>behind.</em></h2>
+        <p>Every visitor leaves a small trace. A thought, a wish, a sentence for someone who might arrive after you.</p>
+        <form id="traceForm">
+          <label for="traceInput">YOUR TRACE <span>MAX 120 CHARACTERS</span></label>
+          <textarea id="traceInput" maxlength="120" placeholder="I hope you find what you're looking for..." required></textarea>
+          <div class="form-bottom"><span id="charCount">0 / 120</span><button type="submit">LEAVE YOUR TRACE ↗</button></div>
+        </form>
+        <div class="trace-wall" id="traceWall"><span class="wall-label">RECENT TRACES</span><div id="traceList"></div></div>
+      </div>
+    </section>
+
+    <section class="finale">
+      <p class="eyebrow">YOU WERE HERE / THAT IS ENOUGH</p>
+      <h2>Somewhere,<br><em>something glows.</em></h2>
+      <button id="randomButton" class="random-button">TAKE ME SOMEWHERE RANDOM <span>↗</span></button>
+      <div class="finale-decoration">✳</div>
+    </section>
+  </main>
+
+  <footer><a class="wordmark" href="#">AFTERGLOW<span>®</span></a><span>AN IMAGINARY INSTITUTION FOR THE CURIOUS.</span><span>© 2026 / OPEN TO THE UNIVERSE</span></footer>
+
+  <div class="modal" id="artModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <p class="eyebrow" id="modalIndex">ARTIFACT / 01</p>
+      <div class="modal-art" id="modalArt"></div>
+      <div class="modal-copy"><h2 id="modalTitle"></h2><p id="modalDescription"></p><span id="modalNote"></span></div>
+      <button class="save-button" id="saveArtifact">♡ SAVE TO MY CABINET</button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
